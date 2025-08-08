@@ -1,0 +1,14 @@
+[MASTER]
+ignore =
+    .venv,
+    __pycache__
+extension-pkg-allow-list =
+    pygame
+
+[MESSAGES CONTROL]
+disable =
+    cyclic-import,
+    useless-parent-delegation
+
+[FORMAT]
+max-line-length = 120
